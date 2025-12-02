@@ -1,0 +1,89 @@
+  
+/* cpmment on fait un navbar*/ 
+.navbar {
+
+    /* 1. Déclare le conteneur comme Flex */
+    display: flex;
+    /* 2. flex-direction  elle par defaut row */
+      
+    /* 3. ALIGNEMENT HORIZONTAL (sur l'axe principal X )  */
+    /* try space-between and compare it with space around */
+    justify-content: space-around;
+
+    /* 4. ALIGNEMENT VERTICAL (sur l'axe secondaire(Y) ) */
+    /* sur l'axe vertical fait les fils on center */
+    align-items: center;
+    background-color: #34495e;
+    height: 60px;
+    list-style: none;
+    padding: 0;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+
+.conteneur-row {
+
+    margin-top: 20px;
+
+    /* 1. Déclare le conteneur comme Flex */
+    display: flex;
+
+
+    /* 2. Définit l'axe principal (ligne(X) ou colonne(Y)). */
+    flex-direction: row; 
+
+
+    /* 3. ALIGNEMENT HORIZONTAL (sur l'axe principal X ) */
+    /* test ses valeur : start , end , center , space-around */
+    justify-content: space-between;
+
+
+     /* 4. ALIGNEMENT VERTICAL (sur l'axe secondaire(Y) ) */
+     /* test ses valeur : start , end , center  */
+    align-items: center;
+
+
+    height: 200px;
+    border: 2px solid #3498db;
+    padding: 10px;
+}
+
+.conteneur-column {
+
+    margin-top: 20px;
+
+    /* 1. Déclare le conteneur comme Flex */
+    display: flex;
+
+    /* 2.Définit l'axe principal (ligne(X) ou colonne(Y)). */
+    flex-direction: column;
+
+    /* 3. ALIGNEMENT VERTICAL (sur l'axe principal Y ) */
+    /* test ses valeur : start , end , center , space-around */
+    justify-content: space-between;
+
+    /* 3. ALIGNEMENT HORIZONTAL (sur l'axe secondaire X ) */
+    /* test ses valeur : start , end , center */
+    align-items: start;
+
+
+    height: 300px;
+    border: 2px solid #3498db;
+    padding: 10px;
+}
+
+.element {
+    background-color: #e74c3c;
+    color: white;
+    padding: 15px;
+    margin: 5px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+
